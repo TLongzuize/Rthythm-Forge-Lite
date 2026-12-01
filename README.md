@@ -13,6 +13,8 @@
 ![Single HTML 7.19 MB](https://img.shields.io/badge/single%20HTML-7.19%20MB-0891b2?style=flat-square)
 ![License MIT](https://img.shields.io/badge/license-MIT-2563eb?style=flat-square)
 
+**Play online** · [rflite.vercel.app](https://rflite.vercel.app/) · [rthythm-forge-lite.vercel.app](https://rthythm-forge-lite.vercel.app/)
+
 [**Download Lite HTML**](https://raw.githubusercontent.com/TLongzuize/Rthythm-Forge-Lite/main/index.html) · [Main project](https://github.com/TLongzuize/Rhythm-Forge/tree/main) · [Changelog](https://github.com/TLongzuize/Rhythm-Forge/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/TLongzuize/Rhythm-Forge/issues/new)
 
 </div>
