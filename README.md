@@ -1,6 +1,8 @@
 # Rhythm Forge Lite Edition v0.4.0
 
-Winter Forge 2026's lightweight distribution includes the four-lane rhythm game, local demo audio, chart generator V1/V2/V3, chart editor, practice, replays and RF-USP saves. The site consists of one self-contained index.html, approximately 7.19 MB.
+**WINTER FORGE 2026**
+
+The official Lite Edition includes the four-lane rhythm game, local demo audio, chart generator V1/V2/V3, chart editor, practice, replays and RF-USP saves. The site consists of one self-contained index.html, approximately 7.19 MB.
 
 ## Play
 
