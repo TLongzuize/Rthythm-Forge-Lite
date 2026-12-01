@@ -15,3 +15,11 @@ Export an RF-USP backup from Save Manager before changing devices or switching b
 ## Maintain the site
 
 The [main repository](https://github.com/TLongzuize/Rhythm-Forge) owns the source, issue tracker, release notes and build instructions. Run `npm run release:local` there and copy the generated `artifacts/v0.4.0/Lite-Web/index.html` here. Serve this directory as a static website. Opening the HTML locally also works offline.
+
+## Credits
+
+- **Project and code** — TLongzuize. [MIT license](LICENSE)
+- **Gameplay and interface inspiration** — osu!mania and osu!lazer.
+- **NEON CIRCUIT** — original synthesized demo created for Rhythm Forge.
+- **Bundled fonts** — Nunito by the Nunito Project Authors and Orbitron by the Orbitron Project Authors, both under the SIL Open Font License 1.1. [Nunito license](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/public/fonts/nunito-OFL.txt) · [Orbitron license](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/public/fonts/orbitron-OFL.txt)
+- **Winter Forge soundtrack and artwork credits for Web and Full** are listed in the main repository. [Full credits](https://github.com/TLongzuize/Rhythm-Forge/tree/codex/winter-forge-v040#credits)
