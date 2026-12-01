@@ -13,7 +13,7 @@
 ![Single HTML 7.19 MB](https://img.shields.io/badge/single%20HTML-7.19%20MB-0891b2?style=flat-square)
 ![License MIT](https://img.shields.io/badge/license-MIT-2563eb?style=flat-square)
 
-[**Play Lite online**](https://rflite.vercel.app/) · [Alternate Lite domain](https://rthythm-forge-lite.vercel.app/) · [Play the full Winter Forge campaign](https://rf4k.vercel.app/)
+[**Play Lite online**](https://rflite.vercel.app/) · [Alternate Lite domain](https://rthythm-forge-lite.vercel.app/) · [Lite on GitHub Pages](https://tlongzuize.github.io/Rthythm-Forge-Lite/) · [Play the full Winter Forge campaign](https://rf4k.vercel.app/)
 
 [**Download Lite HTML**](https://raw.githubusercontent.com/TLongzuize/Rthythm-Forge-Lite/main/index.html) · [Main project](https://github.com/TLongzuize/Rhythm-Forge/tree/main) · [Changelog](https://github.com/TLongzuize/Rhythm-Forge/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/TLongzuize/Rhythm-Forge/issues/new)
 
