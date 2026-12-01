@@ -13,7 +13,7 @@
 ![Single HTML 7.19 MB](https://img.shields.io/badge/single%20HTML-7.19%20MB-0891b2?style=flat-square)
 ![License MIT](https://img.shields.io/badge/license-MIT-2563eb?style=flat-square)
 
-**Play online** · [rflite.vercel.app](https://rflite.vercel.app/) · [rthythm-forge-lite.vercel.app](https://rthythm-forge-lite.vercel.app/)
+[**Play Lite online**](https://rflite.vercel.app/) · [Alternate Lite domain](https://rthythm-forge-lite.vercel.app/) · [Play the full Winter Forge campaign](https://rf4k.vercel.app/)
 
 [**Download Lite HTML**](https://raw.githubusercontent.com/TLongzuize/Rthythm-Forge-Lite/main/index.html) · [Main project](https://github.com/TLongzuize/Rhythm-Forge/tree/main) · [Changelog](https://github.com/TLongzuize/Rhythm-Forge/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/TLongzuize/Rhythm-Forge/issues/new)
 
@@ -23,18 +23,22 @@
 
 | Play | Create | Keep or host |
 |---|---|---|
-| [Choose an edition](#choose-an-edition) | [Generate and edit charts](#generate-and-edit-charts) | [Transfer your library](#transfer-your-library) |
+| [About and editions](#about) | [Generate and edit charts](#generate-and-edit-charts) | [Transfer your library](#transfer-your-library) |
 | [Start playing](#start-playing) | [Practice, scores and replays](#practice-scores-and-replays) | [Host or update Lite](#host-or-update-lite) |
 | [Mobile and accessibility](#mobile-and-accessibility) | [Troubleshooting](#troubleshooting) | [Credits](#credits) |
 
-## Choose an edition
+## About
 
-Lite uses the same core game, chart generators and save format as Web and Full. Its 7.19 MB HTML includes the demo, fonts and runtime. Project status is **Alpha**.
+Rhythm Forge Lite is a four-lane rhythm game for playing charts and creating them from your own music. It includes the NEON CIRCUIT demo, three chart generators, an editor, practice tools and replays in one 7.19 MB HTML file. Play online or save the file for offline use. RF-USP backups let you move your library and progress between Lite, Web and Full.
+
+**Project status: Alpha.**
+
+### Choose an edition
 
 | Edition | Included music | How to open |
 |---|---|---|
 | **Lite** | Original NEON CIRCUIT demo and your imported songs | Save and open `index.html`, or use a hosted copy |
-| **Web** | Demo, imported songs and the Winter Forge campaign with media loaded as needed | Open the main project’s hosted site |
+| **Web** | Demo, imported songs and the Winter Forge campaign with media loaded as needed | [Play on rf4k.vercel.app](https://rf4k.vercel.app/) · [GitHub Pages](https://tlongzuize.github.io/Rhythm-Forge/) |
 | **Full** | Complete Winter Forge campaign and its 23 recordings, plus the demo and imported songs | Open the Full HTML from disk |
 
 The Lost Aurora campaign and Frost Warden are available in Web and Full. Lite retains seasonal progress in RF-USP backups for a later return to either edition. [Edition guide and benchmark](https://github.com/TLongzuize/Rhythm-Forge/blob/main/docs/development/V040_EDITIONS.md)
