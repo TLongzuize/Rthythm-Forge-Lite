@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TLongzuize/Rhythm-Forge/codex/winter-forge-v040/public/favicon.svg" width="88" alt="Rhythm Forge logo" />
+<img src="https://raw.githubusercontent.com/TLongzuize/Rhythm-Forge/main/public/favicon.svg" width="88" alt="Rhythm Forge logo" />
 
 # Rhythm Forge Lite Edition v0.4.0
 
@@ -13,7 +13,7 @@
 ![Single HTML 7.19 MB](https://img.shields.io/badge/single%20HTML-7.19%20MB-0891b2?style=flat-square)
 ![License MIT](https://img.shields.io/badge/license-MIT-2563eb?style=flat-square)
 
-[**Download Lite HTML**](https://raw.githubusercontent.com/TLongzuize/Rthythm-Forge-Lite/codex/winter-forge-v040/index.html) · [Main project](https://github.com/TLongzuize/Rhythm-Forge/tree/codex/winter-forge-v040) · [Changelog](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/CHANGELOG.md) · [Report an issue](https://github.com/TLongzuize/Rhythm-Forge/issues/new)
+[**Download Lite HTML**](https://raw.githubusercontent.com/TLongzuize/Rthythm-Forge-Lite/main/index.html) · [Main project](https://github.com/TLongzuize/Rhythm-Forge/tree/main) · [Changelog](https://github.com/TLongzuize/Rhythm-Forge/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/TLongzuize/Rhythm-Forge/issues/new)
 
 </div>
 
@@ -35,7 +35,7 @@ Lite uses the same core game, chart generators and save format as Web and Full. 
 | **Web** | Demo, imported songs and the Winter Forge campaign with media loaded as needed | Open the main project’s hosted site |
 | **Full** | Complete Winter Forge campaign and its 23 recordings, plus the demo and imported songs | Open the Full HTML from disk |
 
-The Lost Aurora campaign and Frost Warden are available in Web and Full. Lite retains seasonal progress in RF-USP backups for a later return to either edition. [Edition guide and benchmark](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/docs/development/V040_EDITIONS.md)
+The Lost Aurora campaign and Frost Warden are available in Web and Full. Lite retains seasonal progress in RF-USP backups for a later return to either edition. [Edition guide and benchmark](https://github.com/TLongzuize/Rhythm-Forge/blob/main/docs/development/V040_EDITIONS.md)
 
 ## Start playing
 
@@ -55,7 +55,7 @@ The Lost Aurora campaign and Frost Warden are available in Web and Full. Lite re
 
 Tap or hold the matching lane on a touchscreen. **Song Select → Options → Screen orientation** lets you choose Automatic, Portrait or Landscape. Automatic follows the device. Explicit orientation requires browser support. If a touch browser refuses the lock, play continues in the page.
 
-Use **Settings** to change key bindings, timing offset, scroll speed, lane colors, note and receptor sizes, HUD scale and motion. Mobile layout and rotation were tested with browser emulation. Physical-device coverage is tracked in the main repo. [Verification and device coverage](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/docs/development/V040_RELEASE_GATES.md)
+Use **Settings** to change key bindings, timing offset, scroll speed, lane colors, note and receptor sizes, HUD scale and motion. Mobile layout and rotation were tested with browser emulation. Physical-device coverage is tracked in the main repo. [Verification and device coverage](https://github.com/TLongzuize/Rhythm-Forge/blob/main/docs/development/V040_RELEASE_GATES.md)
 
 ## Generate and edit charts
 
@@ -85,7 +85,7 @@ Your library and local profiles live in storage for the current browser and site
 3. Open the destination copy, import the backup and review the merge before applying it.
 4. Check the library and progress before discarding your original backup.
 
-Smart Merge previews incoming changes. Time Machine can restore a local checkpoint. Imported audio is analyzed on your device. [RF-USP format and compatibility](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/docs/development/RF_USP_1_0.md)
+Smart Merge previews incoming changes. Time Machine can restore a local checkpoint. Imported audio is analyzed on your device. [RF-USP format and compatibility](https://github.com/TLongzuize/Rhythm-Forge/blob/main/docs/development/RF_USP_1_0.md)
 
 ## Host or update Lite
 
@@ -112,8 +112,8 @@ Copy `artifacts/v0.4.0/Lite-Web/index.html` here. To host Lite elsewhere, serve 
 - **Project and code** — TLongzuize. [MIT license](LICENSE)
 - **Gameplay and interface inspiration** — osu!mania and osu!lazer.
 - **NEON CIRCUIT** — original synthesized demo created for Rhythm Forge.
-- **Bundled fonts** — Nunito by the Nunito Project Authors and Orbitron by the Orbitron Project Authors, both under the SIL Open Font License 1.1. [Nunito license](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/public/fonts/nunito-OFL.txt) · [Orbitron license](https://github.com/TLongzuize/Rhythm-Forge/blob/codex/winter-forge-v040/public/fonts/orbitron-OFL.txt)
-- **Winter Forge soundtrack and artwork credits for Web and Full** are listed in the main repository. [Full credits](https://github.com/TLongzuize/Rhythm-Forge/tree/codex/winter-forge-v040#credits)
+- **Bundled fonts** — Nunito by the Nunito Project Authors and Orbitron by the Orbitron Project Authors, both under the SIL Open Font License 1.1. [Nunito license](https://github.com/TLongzuize/Rhythm-Forge/blob/main/public/fonts/nunito-OFL.txt) · [Orbitron license](https://github.com/TLongzuize/Rhythm-Forge/blob/main/public/fonts/orbitron-OFL.txt)
+- **Winter Forge soundtrack and artwork credits for Web and Full** are listed in the main repository. [Full credits](https://github.com/TLongzuize/Rhythm-Forge/tree/main#credits)
 
 ## License
 
