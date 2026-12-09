@@ -37,7 +37,7 @@ Rhythm Forge Lite is a four-lane rhythm game for playing charts and creating the
 
 | Edition | Included music | How to open |
 |---|---|---|
-| **Lite** | Original NEON CIRCUIT demo and your imported songs | Save and open `index.html`, or use a hosted copy |
+| **Lite** | Original NEON CIRCUIT demo and your imported songs | [Play on rflite.vercel.app](https://rflite.vercel.app/) |
 | **Web** | Demo, imported songs and the Winter Forge campaign with media loaded as needed | [Play on rf4k.vercel.app](https://rf4k.vercel.app/) · [GitHub Pages](https://tlongzuize.github.io/Rhythm-Forge/) |
 | **Full** | Complete Winter Forge campaign and its 23 recordings, plus the demo and imported songs | Open the Full HTML from disk |
 
