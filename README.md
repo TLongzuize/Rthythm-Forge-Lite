@@ -2,15 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/TLongzuize/Rhythm-Forge/main/public/favicon.svg" width="88" alt="Rhythm Forge logo" />
 
-# Rhythm Forge Lite Edition v0.4.0
+# Rhythm Forge Lite Edition v0.5.0
 
-### WINTER FORGE 2026
+### FORGE UNIVERSE
 
 **Play four-lane rhythm charts and turn your own songs into a portable library.**
 
-![Version 0.4.0](https://img.shields.io/badge/version-v0.4.0-7a5cff?style=flat-square)
+![Version 0.5.0](https://img.shields.io/badge/version-v0.5.0-7a5cff?style=flat-square)
 ![Status Alpha](https://img.shields.io/badge/status-Alpha-f59e0b?style=flat-square)
-![Single HTML 7.19 MB](https://img.shields.io/badge/single%20HTML-7.19%20MB-0891b2?style=flat-square)
+![Single HTML 7.66 MB](https://img.shields.io/badge/single%20HTML-7.66%20MB-0891b2?style=flat-square)
 ![License MIT](https://img.shields.io/badge/license-MIT-2563eb?style=flat-square)
 
 [**Play Lite online**](https://rflite.vercel.app/) · [Alternate Lite domain](https://rthythm-forge-lite.vercel.app/) · [Lite on GitHub Pages](https://tlongzuize.github.io/Rthythm-Forge-Lite/) · [Play the full Winter Forge campaign](https://rf4k.vercel.app/)
@@ -29,7 +29,7 @@
 
 ## About
 
-Rhythm Forge Lite is a four-lane rhythm game for playing charts and creating them from your own music. It includes the NEON CIRCUIT demo, three chart generators, an editor, practice tools and replays in one 7.19 MB HTML file. Play online or save the file for offline use. RF-USP backups let you move your library and progress between Lite, Web and Full.
+Rhythm Forge Lite is a four-lane rhythm game for playing charts and creating them from your own music. It includes the NEON CIRCUIT demo, three chart generators, an editor, practice tools, replays and the Content Pack Manager in one 7.66 MB HTML file. Play online or save the file for offline use. RF-USP backups let you move your library and progress between Lite, Web and Full.
 
 **Project status: Alpha.**
 
@@ -37,11 +37,15 @@ Rhythm Forge Lite is a four-lane rhythm game for playing charts and creating the
 
 | Edition | Included music | How to open |
 |---|---|---|
-| **Lite** | Original NEON CIRCUIT demo and your imported songs | [Play on rflite.vercel.app](https://rflite.vercel.app/) |
+| **Lite** | Original NEON CIRCUIT demo, your imported songs and any compatible packs you install | [Play on rflite.vercel.app](https://rflite.vercel.app/) |
 | **Web** | Demo, imported songs and the Winter Forge campaign with media loaded as needed | [Play on rf4k.vercel.app](https://rf4k.vercel.app/) · [GitHub Pages](https://tlongzuize.github.io/Rhythm-Forge/) |
 | **Full** | Complete Winter Forge campaign and its 23 recordings, plus the demo and imported songs | Open the Full HTML from disk |
 
 The Lost Aurora campaign and Frost Warden are available in Web and Full. Lite retains seasonal progress in RF-USP backups for a later return to either edition. [Edition guide and benchmark](https://github.com/TLongzuize/Rhythm-Forge/blob/main/docs/development/V040_EDITIONS.md)
+
+### Install optional content packs
+
+Download a `.rfpack` from the v0.5.0 release and install it from **Song Select → Content Packs**. **Lunar Forge 2027 · Early Access** opens from **Events → Enter Lunar Forge** after installation. **First Signal** is a small sample pack. [v0.5.0 downloads and Lunar soundtrack credits](https://github.com/TLongzuize/Rhythm-Forge/releases/tag/v0.5.0)
 
 ## Start playing
 
@@ -93,6 +97,8 @@ Your library and local profiles live in storage for the current browser and site
 
 Smart Merge previews incoming changes. Time Machine can restore a local checkpoint. Imported audio is analyzed on your device. [RF-USP format and compatibility](https://github.com/TLongzuize/Rhythm-Forge/blob/main/docs/development/RF_USP_1_0.md)
 
+Install compatible content packs separately on the destination. The account save carries progress and references to pack content.
+
 ## Host or update Lite
 
 This repo distributes the generated `index.html`. Game changes belong in the main project. From its root, run:
@@ -101,7 +107,7 @@ This repo distributes the generated `index.html`. Game changes belong in the mai
 npm run release:local
 ```
 
-Copy `artifacts/v0.4.0/Lite-Web/index.html` here. To host Lite elsewhere, serve the folder containing that entry point with any static HTTPS host. To use Lite offline, save the HTML file and open that copy in a browser.
+Copy `artifacts/v0.5.0/Lite-Web/index.html` here. For a published version, use the corresponding Lite HTML from the official release and verify its SHA-256 against `qualification-sha256.json`. To host Lite elsewhere, serve the folder containing that entry point with any static HTTPS host. To use Lite offline, save the HTML file and open that copy in a browser. [Official v0.5.0 release](https://github.com/TLongzuize/Rhythm-Forge/releases/tag/v0.5.0)
 
 ## Troubleshooting
 
