@@ -34,8 +34,35 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: publish
 
+  release-forge-universe:
+    if: github.ref == 'refs/tags/v0.5.0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the official Lite build
+        run: |
+          asset="Rhythm-Forge-v0.5.0-FORGE-UNIVERSE-Lite.html"
+          cp index.html "$asset"
+          printf '%s  %s\n' '692e38b1f02a406d5cf5f81dcdfa1f230af5fe51e95bef592a9a8e45c3a7a2e0' "$asset" > SHA256SUMS.txt
+          sha256sum --check SHA256SUMS.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Rhythm Forge Lite v0.5.0 — Forge Universe
+          body: |
+            Download the standalone Lite HTML for offline play. It includes NEON CIRCUIT, three chart generators and Content Packs. Online play is available on [GitHub Pages](https://tlongzuize.github.io/Rthythm-Forge-Lite/) and [Vercel](https://rflite.vercel.app/).
+
+            RF-USP saves transfer account progress between Web, Full and Lite. Lite keeps Winter Forge progress for Web and Full, where the Winter campaign is playable.
+
+            Lunar Forge 2027 Early Access is an optional pack. Get the archive and soundtrack credits from the [main v0.5.0 release](https://github.com/TLongzuize/Rhythm-Forge/releases/tag/v0.5.0) and install it from **Song Select → Content Packs**.
+          fail_on_unmatched_files: true
+          files: |
+            Rhythm-Forge-v0.5.0-FORGE-UNIVERSE-Lite.html
+            SHA256SUMS.txt
+
   release:
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: startsWith(github.ref, 'refs/tags/v') && github.ref != 'refs/tags/v0.5.0'
     runs-on: ubuntu-latest
     permissions:
       contents: write
